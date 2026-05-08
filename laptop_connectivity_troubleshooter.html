@@ -517,7 +517,7 @@
       internalWebsiteTest: {
         type: "Question",
         title: "Internal website test",
-        body: "<p>Now test whether the laptop can access an internal force website. Click the link below and then return to this troubleshooter.</p><p><a href='http://jointintranet.shdc.police.uk' target='_blank' rel='noopener noreferrer'>http://jointintranet.shdc.police.uk</a></p>",
+        body: "<p>Now test whether the laptop can access an internal website. Click the link below and then return to this troubleshooter.</p><p><a href='http://jointintranet.shdc.police.uk' target='_blank' rel='noopener noreferrer'>http://jointintranet.shdc.police.uk</a></p>",
         question: "Can you access an internal site such as the Joint Intranet?",
         options: [
           { label: "Yes", next: "m365Test", record: "Internal website loaded" },
@@ -561,7 +561,7 @@
       resolved: {
         type: "Resolved",
         title: "Resolved",
-        body: "<div class='success-panel'><p>The issue appears to be resolved. Please now try the original system or service you needed, for example:</p><ul><li>Book On / Off</li><li>Joint Intranet</li><li>Outlook Online</li><li>Other force system</li></ul></div>",
+        body: "<div class='success-panel'><p>The issue appears to be resolved. Please now try the original system or service you needed, for example:</p><li>Joint Intranet</li><li>Outlook Online</li><li>Other internal system</li></ul></div>",
         question: "Is the issue now resolved?",
         options: [
           { label: "Yes - close this form", next: "endResolved", record: "Confirmed issue resolved" },
@@ -572,7 +572,7 @@
       contactIt: {
         type: "Escalate",
         title: "Contact IT",
-        body: "<div class='escalation-panel'><p><strong>Please contact IT and include the results of the checks you have completed.</strong></p></div><p>If you are working from home and need to contact the Joint IT Service Desk for assistance, please do not ring 101.</p><p>If you can, contact us via email <a href='mailto:it.servicedesk@sussex.pnn.police.uk'>it.servicedesk@sussex.pnn.police.uk</a> or via the <a href='http://svm-sworks-4/sw/selfservice/' target='_blank' rel='noopener noreferrer'>SelfService portal</a>.</p><p>If you need to call us, we can be contacted directly on <strong>01273 635145</strong>.</p><p>Click Copy summary to copy the troubleshooting record, then raise the ticket.</p>",
+        body: "<div class='escalation-panel'><p><strong>Please contact IT and include the results of the checks you have completed.</strong></p></div><p>Click Copy summary to copy the troubleshooting record, then raise the ticket.</p>",
         terminal: true
       },
 
